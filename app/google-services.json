@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "960976383650",
+    "firebase_url": "https://colleg-movie-review-app-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "colleg-movie-review-app",
+    "storage_bucket": "colleg-movie-review-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:960976383650:android:13c5fedfc8634decbd31fb",
+        "android_client_info": {
+          "package_name": "com.example.moviereviewapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDw4gw2ByOocijpq8mCoDtiN8i6W4wfeTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

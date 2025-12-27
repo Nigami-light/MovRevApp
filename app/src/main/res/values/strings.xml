@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MovieReviewApp</string>
+    <string name="movie_title_placeholder">Название фильма</string>
+    <string name="movie_rating_placeholder">Рейтинг: %.1f</string>
+    <string name="review_author_placeholder">Автор: %s</string>
+    <string name="review_text_placeholder">Рецензия: %s</string>
+    <string name="reviews_header">Рецензии</string>
+</resources>
